@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0402-remove-k-digits) |
 | [0415-add-strings](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0541-reverse-string-ii) |
 | [0917-reverse-only-letters](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0917-reverse-only-letters) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0032-longest-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0225-implement-stack-using-queues) |
 | [0394-decode-string](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0402-remove-k-digits) |
 ## Design
 |  |
 | ------- |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0376-wiggle-subsequence) |
+| [0402-remove-k-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0402-remove-k-digits) |
 ## Sliding Window
 |  |
 | ------- |
@@ -271,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0032-longest-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
