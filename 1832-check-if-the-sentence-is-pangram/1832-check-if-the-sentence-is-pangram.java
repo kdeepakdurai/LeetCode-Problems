@@ -1,16 +1,12 @@
 class Solution {
     public boolean checkIfPangram(String sentence) {
         if (sentence.length() < 26) return false;
-        boolean[] seen = new boolean[26];
-        int unique = 0;
-        for (int i = 0; i < sentence.length(); i++) {
-            int idx = sentence.charAt(i) - 'a';
-            if (!seen[idx]) {
-                seen[idx] = true;
-                unique++;
-                if (unique == 26) return true;
+
+        for (char ch = 'a'; ch <= 'z'; ch++) {
+            if (sentence.indexOf(ch) == -1) {
+                return false;
             }
         }
-        return false;
+        return true;
     }
 }
