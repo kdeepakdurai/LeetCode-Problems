@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1748-sum-of-unique-elements) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0917-reverse-only-letters) |
 | [1208-get-equal-substrings-within-budget](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1208-get-equal-substrings-within-budget) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 ## Two Pointers
 |  |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0541-reverse-string-ii) |
 | [0917-reverse-only-letters](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0917-reverse-only-letters) |
 | [0977-squares-of-a-sorted-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String Matching
 |  |
