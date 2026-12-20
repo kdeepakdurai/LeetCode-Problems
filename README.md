@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0225-implement-stack-using-queues) |
 | [0394-decode-string](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0402-remove-k-digits) |
+| [2104-sum-of-subarray-ranges](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Design
 |  |
 | ------- |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0402-remove-k-digits) |
+| [2104-sum-of-subarray-ranges](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Enumeration
 |  |
 | ------- |
