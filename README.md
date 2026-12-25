@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0415-add-strings) |
+| [0672-bulb-switcher-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3524-find-x-value-of-array-i](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/3524-find-x-value-of-array-i) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -255,10 +257,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kdeepakdurai/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
